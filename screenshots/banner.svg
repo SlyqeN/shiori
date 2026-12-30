@@ -48,11 +48,11 @@
   <ellipse class="pt" cx="1645" cy="135" rx="7" ry="4" fill="#ffa8cd" style="animation-duration:7.8s;animation-delay:-5.1s"/>
   <ellipse class="pt" cx="1475" cy="95" rx="7.5" ry="4.5" fill="#ffd0e4" style="animation-duration:10.4s;animation-delay:-2.0s"/>
   <ellipse class="pt" cx="1995" cy="145" rx="8" ry="4" fill="#ffb8d7" style="animation-duration:8.8s;animation-delay:-6.8s"/>
-  <text x="124" y="294" class="title" fill="#27113b" opacity=".75">Shiori · 栞</text>
-  <text x="118" y="286" class="title">Shiori · 栞</text>
+  <text x="124" y="294" class="title" fill="#27113b" opacity=".75">Shiori 栞</text>
+  <text x="118" y="286" class="title">Shiori 栞</text>
   <text x="124" y="362" class="sub" fill="#200d33" opacity=".75">Личный дневник аниме и рекомендации</text>
   <text x="122" y="359" class="sub">Личный дневник аниме и рекомендации</text>
   <rect x="122" y="396" width="548" height="58" rx="16" fill="#2a1642" fill-opacity=".82" stroke="#ff9ebb" stroke-opacity=".68" stroke-width="2.5"/>
-  <text x="396" y="435" text-anchor="middle" class="tag">Python · REST · AniList GraphQL</text>
+  <text x="396" y="435" text-anchor="middle" class="tag">Python / REST / AniList GraphQL</text>
 </g>
 </svg>
