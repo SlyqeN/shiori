@@ -1,0 +1,26 @@
+[
+  {
+    "action": "PROGRESS",
+    "title": "Провожающая в последний путь Фрирен",
+    "detail": "Серия 22 / 28 · POST /api/v1/library/154587/progress",
+    "_id": "acd6edc87a75",
+    "created_at": 1797848365,
+    "updated_at": 1797848365
+  },
+  {
+    "action": "SCORE",
+    "title": "Врата Штейна",
+    "detail": "Оценка 10.0 ★ · PATCH /api/v1/library/9253",
+    "_id": "860ce53cb822",
+    "created_at": 1797848365,
+    "updated_at": 1797848365
+  },
+  {
+    "action": "SYNC",
+    "title": "AniList GraphQL",
+    "detail": "Синхронизировано 19 документов в NoSQL",
+    "_id": "2b205fd64101",
+    "created_at": 1797848365,
+    "updated_at": 1797848365
+  }
+]

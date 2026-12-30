@@ -1,0 +1,8 @@
+services:
+  shiori:
+    build: .
+    ports:
+      - "127.0.0.1:8088:8088"
+    volumes:
+      - ./data:/app/data
+      - ./static/posters:/app/static/posters
